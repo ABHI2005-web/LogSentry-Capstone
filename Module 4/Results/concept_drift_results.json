@@ -1,0 +1,28 @@
+{
+    "total_event_types": 29,
+    "original_event_types": 17,
+    "new_event_types_count": 12,
+    "new_event_occurrences": 5366,
+    "new_event_frequencies": {
+        "E7": 3416,
+        "E13": 1464,
+        "E14": 155,
+        "E10": 108,
+        "E15": 65,
+        "E8": 49,
+        "E29": 47,
+        "E12": 34,
+        "E1": 10,
+        "E17": 9,
+        "E19": 5,
+        "E24": 4
+    },
+    "test_detection_performance": {
+        "accuracy": 0.977,
+        "precision": 1.0,
+        "recall": 0.215,
+        "f1_score": 0.3539
+    },
+    "detection_method": "New event presence rule",
+    "observation": "All 12 new event types occurred only in failed blocks in the analyzed dataset. The rule has high precision but low recall."
+}

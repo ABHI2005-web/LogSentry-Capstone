@@ -1,0 +1,28 @@
+{
+    "DeepLog": {
+        "test_loss": 0.10609,
+        "top1_accuracy": 0.9489,
+        "top5_accuracy": 1.0
+    },
+    "LogSENTRY": {
+        "test_loss": 0.1051,
+        "top1_accuracy": 0.9498,
+        "top5_accuracy": 1.0
+    },
+    "improvement": {
+        "top1_accuracy_percentage_points": 0.0944,
+        "top5_accuracy_percentage_points": 0,
+        "test_loss_reduction": 0.000982
+    },
+    "new_event_detection": {
+        "accuracy": 0.977,
+        "precision": 1.0,
+        "recall": 0.215,
+        "f1_score": 0.3539
+    },
+    "ewc_retention": {
+        "before_top1_accuracy": 0.95,
+        "after_top1_accuracy": 0.9501,
+        "change_percentage_points": 0.0037
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "decision_method": "Confidence threshold and top-5 membership heuristic",
+    "confidence_threshold": 0.95,
+    "successful_test_blocks": {
+        "Normal": 85.97,
+        "Monitor": 14.02,
+        "Likely Anomaly": 0,
+        "New Template Candidate": 0
+    },
+    "failed_test_blocks": {
+        "Normal": 57.02,
+        "Monitor": 34.68,
+        "Likely Anomaly": 2.22,
+        "New Template Candidate": 6.08
+    },
+    "important_limitation": "The offline analysis uses actual next-event membership in top-5 predictions. Actual next events are unknown during live prediction, so this is not yet a deployable online decision rule."
+}

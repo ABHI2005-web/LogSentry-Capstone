@@ -1,0 +1,21 @@
+{
+    "method": "Elastic Weight Consolidation (EWC)",
+    "ewc_lambda": 1000,
+    "learning_rate": 1e-05,
+    "training_batches": 100,
+    "fisher_information": {
+        "embedding": 1.15e-08,
+        "lstm_weight_ih_l0": 1.55e-08,
+        "lstm_weight_hh_l0": 7.3e-09,
+        "lstm_weight_ih_l1": 3.8e-08,
+        "lstm_weight_hh_l1": 4.18e-08,
+        "fc_weight": 6.1045e-06,
+        "fc_bias": 1.19079e-05
+    },
+    "original_event_retention": {
+        "before_accuracy": 0.95,
+        "after_accuracy": 0.9501,
+        "change_percentage_points": 0.0037
+    },
+    "observation": "Original event prediction performance remained nearly unchanged after EWC fine-tuning."
+}

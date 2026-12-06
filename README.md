@@ -71,10 +71,13 @@ The project is divided into five modules.
 
 ## 5. Technologies Used
 
-- **Programming Language:** Python
+-**Programming Language:** Python
 - **Backend Framework:** Flask
 - **Deep Learning Framework:** PyTorch
 - **Frontend:** HTML and CSS
+- **Data Handling:** Pandas and NumPy
+- **Log Parsing:** Drain3
+- **Machine Learning Model:** LSTM
 - **Data Formats:** JSON and CSV
 
 ## 6. Repository Structure
